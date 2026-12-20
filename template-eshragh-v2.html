@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1A4350">
+<meta name="description" content="قالب فارسی و راست‌چین template-eshragh برای ساخت صفحات HTML حرفه‌ای و قابل ارائه">
+<title>[عنوان پروژه] | قالب template-eshragh</title>
+<style>
+:root{--ink:#173943;--teal:#1A4350;--brick:#A64932;--cream:#F9F5EE;--peach:#FEEBD4;--muted:#66777a;--paper:#fffdf9;--line:#e7ded2;--shadow:0 18px 55px #17394312}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;background:var(--cream);color:var(--ink);font-family:Tahoma,"Segoe UI",sans-serif;line-height:1.9}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}.top{position:sticky;top:0;z-index:20;background:#f9f5eeeF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.rail{overflow:auto;scrollbar-width:thin}.trk{display:flex;gap:8px;width:max-content;min-width:100%;padding:12px 0}.trk a{padding:7px 15px;border-radius:30px;color:var(--muted);font-size:13px;white-space:nowrap}.trk a:hover,.trk a.on{background:var(--teal);color:white}.hero{position:relative;overflow:hidden;margin:28px 0 22px;padding:clamp(28px,6vw,72px);border-radius:30px;background:var(--teal);color:white;box-shadow:var(--shadow)}.hero:before,.hero:after{content:"";position:absolute;border:1px solid #ffffff28;border-radius:50%;width:420px;height:420px;left:-120px;top:-190px}.hero:after{width:260px;height:260px;left:60px;top:-90px}.hero>*{position:relative;z-index:1}.brand-row{display:flex;align-items:center;gap:18px;margin-bottom:34px}.logo-slot{width:104px;height:78px;display:grid;place-items:center;border:1px dashed #ffffff9c;border-radius:16px;background:#ffffff12;color:#fff;font-size:12px;text-align:center;padding:8px}.logo-slot img{max-width:100%;max-height:100%;object-fit:contain}.eyebrow{color:#f4c9a7;font-size:13px;letter-spacing:.04em}.hero h1{font-size:clamp(30px,5vw,56px);line-height:1.35;margin:8px 0 14px}.hero p{max-width:680px;color:#e4eeee;margin:0}.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}.pill{border:1px solid #ffffff55;border-radius:30px;padding:5px 13px;font-size:12px}.section{margin:22px 0;padding:clamp(22px,4vw,42px);background:var(--paper);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow)}.section-head{display:flex;align-items:flex-start;gap:16px;margin-bottom:22px}.num{flex:0 0 44px;height:44px;display:grid;place-items:center;background:var(--peach);color:var(--brick);border-radius:14px;font-weight:bold}.section h2{font-size:clamp(22px,3vw,30px);line-height:1.5;margin:0}.section h3{font-size:18px;margin:0 0 8px}.section-head p,.muted{color:var(--muted);margin:4px 0 0}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}.card{grid-column:span 4;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}.card.wide{grid-column:span 6}.card.full{grid-column:1/-1}.card p{color:var(--muted);margin:6px 0 0}.tag{display:inline-block;color:var(--brick);background:var(--peach);border-radius:20px;padding:2px 10px;font-size:12px;margin-bottom:10px}.callout{padding:18px 20px;background:#f5eee4;border-right:4px solid var(--brick);border-radius:12px;margin-top:18px}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.step{padding:16px;border-radius:15px;background:#f5eee4;border-top:3px solid var(--brick)}.step b{display:block;margin-bottom:5px}.bar{height:9px;background:#eadfd1;border-radius:20px;overflow:hidden;margin:12px 0}.bar i{display:block;height:100%;background:var(--brick);border-radius:20px}.budget{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:17px 20px;border:1px solid var(--line);border-radius:15px;margin:10px 0}.budget strong{font-size:20px;color:var(--teal)}.footer{padding:36px 0 52px;text-align:center;color:var(--muted);font-size:13px}.footer b{color:var(--teal)}.edit{color:var(--brick);font-weight:bold}.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){.wrap{width:min(100% - 22px,640px)}.hero{border-radius:22px}.section{border-radius:18px;padding:22px 17px}.card,.card.wide{grid-column:1/-1}.steps{grid-template-columns:repeat(2,1fr)}.brand-row{align-items:flex-start}.logo-slot{width:82px;height:66px}}
+@media(max-width:420px){.steps{grid-template-columns:1fr}.hero{padding:25px 20px}.budget{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+
+@font-face{font-family:Darvish;src:url('assets/darvish.woff') format('woff');font-weight:400;font-style:normal;font-display:swap}
+:root{--user-font-size:16px}
+body{font-family:Darvish,Tahoma,sans-serif;font-size:var(--user-font-size,16px)}
+.editorbar{position:sticky;top:0;z-index:30;background:#fffdf9f2;backdrop-filter:blur(12px);border-bottom:1px solid #e7ded2}
+.editorbar .inner{width:min(1120px,calc(100% - 28px));margin:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:9px 0}
+.editorbar button{border:0;border-radius:11px;padding:9px 14px;background:#1A4350;color:white;font:inherit;font-size:13px;cursor:pointer}
+.editorbar .save{background:#A64932}.editorbar .alt{background:#FEEBD4;color:#1A4350}
+.editorbar label{font-size:12px;display:flex;align-items:center;gap:8px}.editorbar input{width:115px;accent-color:#A64932}
+.editor-status{font-size:12px;color:#66777a;margin-inline-start:auto}
+body.editing main [data-editable]{outline:1px dashed #A64932;outline-offset:3px;cursor:text}
+body.editing main [data-editable]:focus{outline:2px solid #A64932;background:#fffaf3}
+@media(max-width:650px){.editorbar .inner{gap:7px}.editorbar button{padding:8px 10px}.editor-status{width:100%;margin:0}}
+</style>
+<meta name="template-eshragh-version" content="2.0.0"><meta name="template-eshragh-editor" content="browser-edit-save"></head>
+<body>
+<nav class="top" aria-label="فهرست بخش‌ها"><div class="wrap rail"><div class="trk">
+<a href="#s1" class="on">آغاز</a><a href="#s2">معرفی</a><a href="#s3">اهداف</a><a href="#s4">دامنه و خروجی</a><a href="#s5">زمان‌بندی</a><a href="#s6">بودجه</a><a href="#s7">اجرا و پرداخت</a><a href="#s8">تماس</a>
+</div></div></nav>
+<div class="editorbar" id="editorbar"><div class="inner">
+<button id="editToggle" type="button">✎ ویرایش در مرورگر</button>
+<label>اندازه قلم <input id="fontSize" type="range" min="12" max="30" value="16"><output id="fontValue">۱۶</output></label>
+<button class="save" id="saveHtml" type="button">ذخیره خروجی HTML</button>
+<button class="alt" id="printPage" type="button">چاپ / PDF</button>
+<span class="editor-status" id="editorStatus">برای ویرایش، دکمه ویرایش را فعال کنید.</span>
+</div></div>
+
+<main class="wrap">
+<section data-editable="true" class="hero reveal" id="s1">
+<div class="brand-row">
+<div class="logo-slot" aria-label="محل درج لوگو"><!-- لوگوی خود را جایگزین کنید؛ می‌توانید یک تگ img در این کادر قرار دهید. -->محل درج لوگو</div>
+<div><div class="eyebrow">قالب ارائه حرفه‌ای | template-eshragh</div><div style="font-size:13px;color:#d9e6e6">نام سازمان / برند: <span class="edit">[نام مجموعه]</span></div></div>
+</div>
+<div class="eyebrow">[نوع سند یا عنوان کوتاه]</div>
+<h1>[عنوان اصلی پروژه یا پیشنهاد]</h1>
+<p>[در دو یا سه جمله توضیح دهید این سند درباره چیست، چه مسئله‌ای را حل می‌کند و مخاطب آن چه کسی است.]</p>
+<div class="meta"><span class="pill">[تاریخ]</span><span class="pill">[نام ارائه‌دهنده]</span><span class="pill">نسخه [۱.۰]</span></div>
+</section>
+
+<section data-editable="true" class="section reveal" id="s2"><div class="section-head"><span class="num">۰۱</span><div><h2>معرفی طرح</h2><p>[خلاصه‌ای روشن از موضوع و ضرورت آن]</p></div></div>
+<div class="grid"><article class="card wide"><span class="tag">زمینه</span><h3>مسئله یا فرصت چیست؟</h3><p>[شرح زمینه، نیاز موجود و دلیل اهمیت پروژه را بنویسید.]</p></article><article class="card wide"><span class="tag">پاسخ پیشنهادی</span><h3>راهکار کلی</h3><p>[راهکار پیشنهادی و ارزش اصلی آن را توضیح دهید.]</p></article></div>
+</section>
+
+<section data-editable="true" class="section reveal" id="s3"><div class="section-head"><span class="num">۰۲</span><div><h2>اهداف و مخاطبان</h2><p>نتیجه مورد انتظار و افرادی که از پروژه بهره می‌برند</p></div></div>
+<div class="grid"><article class="card"><h3>هدف اصلی</h3><p>[هدف اصلی و قابل سنجش]</p></article><article class="card"><h3>اهداف فرعی</h3><p>[هدف فرعی اول، دوم و سوم]</p></article><article class="card"><h3>مخاطبان</h3><p>[مخاطبان مستقیم و غیرمستقیم]</p></article></div>
+<div class="callout"><b>شاخص موفقیت:</b> [یک یا چند شاخص کلیدی عملکرد و معیار سنجش را وارد کنید.]</div>
+</section>
+
+<section data-editable="true" class="section reveal" id="s4"><div class="section-head"><span class="num">۰۳</span><div><h2>دامنه، مراحل و خروجی‌ها</h2><p>مشخص کنید چه کارهایی انجام می‌شود و چه چیزهایی تحویل خواهد شد.</p></div></div>
+<div class="grid"><article class="card"><span class="tag">مرحله اول</span><h3>[عنوان مرحله]</h3><p>[فعالیت‌های کلیدی و مسئول اجرا]</p></article><article class="card"><span class="tag">مرحله دوم</span><h3>[عنوان مرحله]</h3><p>[فعالیت‌های کلیدی و مسئول اجرا]</p></article><article class="card"><span class="tag">مرحله سوم</span><h3>[عنوان مرحله]</h3><p>[فعالیت‌های کلیدی و مسئول اجرا]</p></article><article class="card full"><h3>فهرست تحویل‌دادنی‌ها</h3><p>[خروجی ۱]　•　[خروجی ۲]　•　[خروجی ۳]　•　[مستندات و فایل‌های نهایی]</p></article></div>
+</section>
+
+<section data-editable="true" class="section reveal" id="s5"><div class="section-head"><span class="num">۰۴</span><div><h2>برنامه اجرایی و زمان‌بندی</h2><p>[مدت کل پروژه و منطق توالی فعالیت‌ها]</p></div></div>
+<div class="steps"><div class="step"><b>۱. [بازه اول]</b><span class="muted">[فعالیت و خروجی]</span><div class="bar"><i style="width:25%"></i></div></div><div class="step"><b>۲. [بازه دوم]</b><span class="muted">[فعالیت و خروجی]</span><div class="bar"><i style="width:50%"></i></div></div><div class="step"><b>۳. [بازه سوم]</b><span class="muted">[فعالیت و خروجی]</span><div class="bar"><i style="width:75%"></i></div></div><div class="step"><b>۴. [بازه چهارم]</b><span class="muted">[فعالیت و خروجی]</span><div class="bar"><i style="width:100%"></i></div></div></div>
+<div class="callout">[نقاط کنترل، تأیید کارفرما و وابستگی‌های زمانی را اینجا بنویسید.]</div>
+</section>
+
+<section data-editable="true" class="section reveal" id="s6"><div class="section-head"><span class="num">۰۵</span><div><h2>برآورد مالی و منابع</h2><p>هزینه‌ها را شفاف، دسته‌بندی‌شده و قابل بررسی نمایش دهید.</p></div></div>
+<div class="budget"><span> [ردیف هزینه اول]</span><strong>[مبلغ] تومان</strong></div><div class="budget"><span>[ردیف هزینه دوم]</span><strong>[مبلغ] تومان</strong></div><div class="budget"><span>[ردیف هزینه سوم]</span><strong>[مبلغ] تومان</strong></div><div class="budget" style="background:var(--peach);border-color:transparent"><b>جمع کل برآورد</b><strong>[مبلغ نهایی] تومان</strong></div>
+<p class="muted">[فرضیات مالی، مالیات، موارد خارج از دامنه و اعتبار زمانی پیشنهاد را درج کنید.]</p>
+</section>
+
+<section data-editable="true" class="section reveal" id="s7"><div class="section-head"><span class="num">۰۶</span><div><h2>مدیریت اجرا و شرایط پرداخت</h2><p>نحوه هماهنگی، تأیید مراحل و آزادسازی پرداخت‌ها</p></div></div>
+<div class="grid"><article class="card"><span class="tag">پرداخت اول</span><h3>[درصد یا مبلغ]</h3><p>[زمان یا شرط پرداخت]</p></article><article class="card"><span class="tag">پرداخت دوم</span><h3>[درصد یا مبلغ]</h3><p>[زمان یا شرط پرداخت]</p></article><article class="card"><span class="tag">پرداخت نهایی</span><h3>[درصد یا مبلغ]</h3><p>[زمان یا شرط پرداخت]</p></article></div>
+<div class="callout"><b>سازوکار تأیید:</b> [مسئول تأیید، شیوه ارائه گزارش و مهلت اعلام نظر را مشخص کنید.]</div>
+</section>
+
+<section data-editable="true" class="section reveal" id="s8"><div class="section-head"><span class="num">۰۷</span><div><h2>اطلاعات تماس و گام بعدی</h2><p>راه ارتباطی و اقدام مورد انتظار از مخاطب</p></div></div>
+<div class="grid"><article class="card wide"><h3>[نام ارائه‌دهنده / مجموعه]</h3><p>ایمیل: [نشانی ایمیل]<br>تلفن: [شماره تماس]<br>وب‌سایت: [نشانی وب‌سایت]</p></article><article class="card wide"><h3>گام بعدی</h3><p>[جلسه ارائه، بررسی پیشنهاد، تأیید دامنه یا آغاز همکاری]</p></article></div>
+</section>
+<footer data-editable="true" class="footer">تهیه‌شده با قالب <b>template-eshragh</b> · [نام سازمان یا ارائه‌دهنده]</footer>
+</main>
+<script>
+const links=[...document.querySelectorAll('.trk a')],sections=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const reveal=new IntersectionObserver(items=>items.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');reveal.unobserve(x.target)}}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>reveal.observe(el));
+const navObserver=new IntersectionObserver(items=>items.forEach(x=>{if(x.isIntersecting){links.forEach(a=>{const active=a.getAttribute('href')==='#'+x.target.id;a.classList.toggle('on',active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}}),{rootMargin:'-25% 0px -65% 0px'});
+sections.forEach(s=>navObserver.observe(s));
+</script>
+
+<script id="templateEshraghEditor">(()=>{const b=document.body,t=document.getElementById('editToggle'),r=document.getElementById('fontSize'),o=document.getElementById('fontValue'),st=document.getElementById('editorStatus'),els=[...document.querySelectorAll('main [data-editable]')],fa=n=>String(n).replace(/[0-9]/g,d=>'۰۱۲۳۴۵۶۷۸۹'[+d]);function size(v){document.documentElement.style.setProperty('--user-font-size',v+'px');r.value=v;o.textContent=fa(v)}size(16);t.onclick=()=>{let on=!b.classList.contains('editing');b.classList.toggle('editing',on);els.forEach(x=>{x.contentEditable=on?'true':'false';x.spellcheck=on});t.textContent=on?'پایان ویرایش':'✎ ویرایش در مرورگر';st.textContent=on?'روی متن‌های صفحه کلیک کنید و تغییر دهید.':'ویرایش غیرفعال شد.'};r.oninput=()=>size(r.value);document.getElementById('saveHtml').onclick=()=>{let was=b.classList.contains('editing');b.classList.remove('editing');els.forEach(x=>{x.removeAttribute('contenteditable');x.removeAttribute('spellcheck')});let html='<!doctype html>\\n'+document.documentElement.outerHTML,blob=new Blob([html],{type:'text/html;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=(document.title||'template-eshragh').replace(/[\\\\/:*?"<>|]/g,'-')+'.html';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);if(was){b.classList.add('editing');els.forEach(x=>x.contentEditable='true')}st.textContent='فایل HTML با تغییرات فعلی ذخیره شد.'};document.getElementById('printPage').onclick=()=>window.print();document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='s'){e.preventDefault();document.getElementById('saveHtml').click()}});})();</script>
+</body></html>
