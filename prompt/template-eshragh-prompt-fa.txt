@@ -21,7 +21,7 @@
 - مدیرعامل: دکتر محمد افصحی
 - ارائه‌دهنده: دکتر محمد افصحی
 - ایمیل: info@farsi-institute.ir
-- تلفن: 09352500162
+- تلفن نمایشی: ۰۹۳۵۲۵۰۰۱۶۲ (در href مربوط به tel: مقدار استاندارد فنی را حفظ کن)
 - وب‌سایت: https://farsi-institute.ir
 - لوگوی مرجع: https://farsi-institute.ir/wp-content/uploads/imagesite/%D9%84%D9%88%DA%AF%D9%88%DB%8C-%D9%85%D9%88%D8%B3%D8%B3%D9%87-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C-%D9%87%D9%86%D8%B1%DB%8C-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C.png
 
